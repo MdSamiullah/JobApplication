@@ -2,7 +2,7 @@
  * Built files are listed at build time (scripts/build-sw.mjs) and saved on first visit.
  * Pages: network first, then the saved copy. Built files: saved copy first (their names change with each version).
  * Server requests (/api, the Cloudflare Worker, AI services) are never saved. */
-const VERSION = 'e63d6a37769e';
+const VERSION = '0ef402938ffb';
 const FILES = ["./","assets/docxTemplate-CIDxh0x3.js","assets/freeTier-DH7Q1GJ7.js","assets/index-DEVVwzFW.css","assets/index-dm-Tsmk-.js","assets/latexXe-Bk-0VYHn.js","assets/pdf.worker.min-BBB_QPOU.js","assets/pdf.worker.min-rsCePomN.mjs","assets/vendor-DTAimW5S.js","assets/worker-BzDtYIsj.js","auth-redirect.html","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","jobpack-save-extension.zip","latex/LICENSE-SwiftLaTeX.txt","latex/README.txt","latex/swiftlatexpdftex.js","latex/swiftlatexpdftex.wasm","manifest.webmanifest","index.html"];
 const CACHE = `jobpack-${VERSION}`;
 
