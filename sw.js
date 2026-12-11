@@ -2,8 +2,8 @@
  * Built files are listed at build time (scripts/build-sw.mjs) and saved on first visit.
  * Pages: network first, then the saved copy. Built files: saved copy first (their names change with each version).
  * Server requests (/api, the Cloudflare Worker, AI services) are never saved. */
-const VERSION = '0ef402938ffb';
-const FILES = ["./","assets/docxTemplate-CIDxh0x3.js","assets/freeTier-DH7Q1GJ7.js","assets/index-DEVVwzFW.css","assets/index-dm-Tsmk-.js","assets/latexXe-Bk-0VYHn.js","assets/pdf.worker.min-BBB_QPOU.js","assets/pdf.worker.min-rsCePomN.mjs","assets/vendor-DTAimW5S.js","assets/worker-BzDtYIsj.js","auth-redirect.html","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","jobpack-save-extension.zip","latex/LICENSE-SwiftLaTeX.txt","latex/README.txt","latex/swiftlatexpdftex.js","latex/swiftlatexpdftex.wasm","manifest.webmanifest","index.html"];
+const VERSION = '753c69781a30';
+const FILES = ["./","assets/docxTemplate-DnGzlS1k.js","assets/freeTier-CA1PE1jR.js","assets/index-BzL7T4FN.js","assets/index-DEVVwzFW.css","assets/latexXe-CMu8nXi3.js","assets/pdf.worker.min-BBB_QPOU.js","assets/pdf.worker.min-rsCePomN.mjs","assets/vendor-Ccu1Rd3-.js","assets/worker-BzDtYIsj.js","auth-redirect.html","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","jobpack-save-extension.zip","latex/LICENSE-SwiftLaTeX.txt","latex/README.txt","latex/swiftlatexpdftex.js","latex/swiftlatexpdftex.wasm","manifest.webmanifest","index.html"];
 const CACHE = `jobpack-${VERSION}`;
 
 self.addEventListener('install', (e) => {
